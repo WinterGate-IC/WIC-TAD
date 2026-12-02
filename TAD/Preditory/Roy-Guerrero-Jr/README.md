@@ -58,4 +58,4 @@ While there is no direct, confirmed membership in UTTP or 764, the behavioral ma
 ---
 
 ## ⚖️ WIC Operational Directive & Ethics
-This archive entry serves as a permanent, sourced record of the subject's behavior. We do not entrap, harm, or harass. We observe, document, analyze. If evidence of imminent physical violence is detected, it will be forwarded to the relevant law enforcement authorities (FBI IC3, NCMEC).
+This archive entry serves as a permanent, sourced record of the subject's behavior. We do not entrap, harm, or harass. We observe, document, analyze. If evidence of imminent physical violence is detected, we will send a victim notice advising to report to the relevant law enforcement authorities (FBI IC3, NCMEC).
